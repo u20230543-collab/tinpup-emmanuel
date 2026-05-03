@@ -1,0 +1,153 @@
+#titulo {
+    background-color: #ff4c68;
+    color: #fff;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 3.5rem;
+    line-height: 1.5;
+}
+
+.espacio-titulo {
+    padding: 3% 15%;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar-brand {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.navbar {
+    padding-bottom: 0 0 4.5rem;
+}
+
+.nav-item {
+    padding: 0 18px;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    font-family: 'Montserrat-Light', sans-serif;
+    font-weight: 100;
+}
+
+.download-button {
+    margin: 5% 3% 5% 0;
+}
+
+.title-image {
+    width: 60%;
+    transform: rotate(25deg);
+}
+
+#caracteristicas {
+    padding: 7% 15%;
+}
+
+.caja-caracteristica {
+    text-align: center;
+    padding: 5%;
+}
+
+h3 {
+    font-family: 'Montserrat';
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+p {
+    color: #8f8f8f;
+}
+
+.icon {
+    color: #ef8172;
+    margin-bottom: 1rem;
+}
+
+.icon:hover {
+    color: #ff4c68;
+}
+
+#testimonios {
+    padding: 7% 15%;
+    text-align: center;
+    background-color: #ef8172;
+    color: #fff;
+}
+
+h2 {
+    color: #000000;
+}
+
+.img-testimonio {
+    width: 10%;
+    border-radius: 100%;
+    margin: 20px;
+}
+
+#prensa {
+    background-color: #ef8172;
+    text-align: center;
+    padding-bottom: 3%;
+}
+
+.logo-prensa {
+    width: 15%;
+    margin: 20px 20px 50px;
+}
+
+.carousel-item {
+    padding: 7% 15%;
+}
+.card-header{
+    text-align: center;
+    background-color: #fd7489;
+    color: #000;
+}
+.card{
+    text-align: center;
+    background-color: #ffdce1;
+    color: #ffffff;
+}
+#precios{
+    padding: 3%;
+    text-align: center;
+}
+.precios-col {
+    h2 color: #000;
+    padding: 3%;
+}
+#cta{
+    background-color: #ff4c68;
+    padding: 7% 15%;
+    text-align: center;
+}
+.encabezado-cta{
+    font-family: montserrat;
+    font-weight: 900;
+    font-size: 3.5rem;
+    line-height: 1.5;
+    color: rgb(230, 230, 230);
+}
+footer{
+    padding: 7% 15%;
+    text-align: center;
+}
+.social-icon{
+    margin: 2% 1%;
+}
+@media ( max-width: 1028px) { 
+    #titulo{
+        text-align: center;
+    }
+    .title-image{
+        position:static;
+        transform: rotate(0);
+    }
